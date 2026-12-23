@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0",
+  "windows": "windows/Sunline-Setup-0.5.0.exe",
+  "sha256": "f83542c592f92f33462a1f83f74bef26fb00d7a4856b3508895eb56dd2f661bc",
+  "pi": "sunline-pi-installer.sh",
+  "notes": "Installs in Program Files, darker night side with brighter city lights, and automatic updates.",
+  "published": "2026-12-23T03:14:55Z"
+}
