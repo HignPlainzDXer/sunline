@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "windows": "windows/Sunline-Setup-0.5.0.exe",
-  "sha256": "f83542c592f92f33462a1f83f74bef26fb00d7a4856b3508895eb56dd2f661bc",
+  "version": "0.6.0",
+  "windows": "windows/Sunline-Setup-0.6.0.exe",
+  "sha256": "8cb5572da083f4a80153a1b8f6248124cb7b0743fe442e9a692d94ecd1c008bf",
   "pi": "sunline-pi-installer.sh",
-  "notes": "Installs in Program Files, darker night side with brighter city lights, and automatic updates.",
-  "published": "2026-12-23T03:14:55Z"
+  "notes": "New installer in the same style as HamStation: installs just for you with no admin prompt, Desktop and Start menu icons, and quiet updates. Older Sunline copies are removed and your callsign and settings are kept. 73 de K0BF",
+  "published": "2026-12-23T03:29:05Z"
 }
