@@ -8,8 +8,8 @@ You don't need a GitHub account to download it.
 
 ## Download and install (about 2 minutes)
 
-1. Click **[windows](windows)** above, then the **`Sunline-Setup-…exe`** file, then the **download** button (↓) at the right.
-   Your browser downloads it.
+1. Click this link: **[⬇ Download Sunline-Setup-0.6.0.exe](https://github.com/HignPlainzDXer/sunline/raw/main/windows/Sunline-Setup-0.6.0.exe)**
+   Your browser downloads it (about 85 MB).
 2. Open the downloaded file (double-click it, or click it in your browser's downloads list).
 3. Windows may show a blue box saying **"Windows protected your PC"**. That only means
    Sunline isn't from a big software company. Click **More info**, then **Run anyway**.
@@ -32,7 +32,7 @@ again. Your callsign and settings are kept.
 
 ## Raspberry Pi
 
-Download **`sunline-pi-installer.sh`** above and run `bash sunline-pi-installer.sh` in a terminal.
+Download **[sunline-pi-installer.sh](https://github.com/HignPlainzDXer/sunline/raw/main/sunline-pi-installer.sh)** and run `bash sunline-pi-installer.sh` in a terminal.
 
 ## Questions or problems
 
